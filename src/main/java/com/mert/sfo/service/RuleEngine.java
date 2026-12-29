@@ -40,8 +40,8 @@ public class RuleEngine {
     }
 
     public static String normalizeExt(String ext) {
-        String e = ext.trim().toLowerCase();
-        return e.startsWith(".") ? e : "." + e;
+        String normalizedExtension = ext.trim().toLowerCase();
+        return normalizedExtension.startsWith(".") ? normalizedExtension : "." + normalizedExtension;
     }
 
     private static String extension(String name) {
